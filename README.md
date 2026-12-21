@@ -19,7 +19,7 @@ For Desktop, add the package to global `opencode.json(c)`:
 
 ```jsonc
 {
-  "plugins": [{ "package": "github:thedtvn/ask87_opencode" }]
+  "plugins": [{ "package": "github:dtvnpoc/ask87_opencode" }]
 }
 ```
 
@@ -27,7 +27,7 @@ For TUI, add its TUI-only part to global `cli.json`:
 
 ```jsonc
 {
-  "plugins": [{ "package": "github:thedtvn/ask87_opencode" }]
+  "plugins": [{ "package": "github:dtvnpoc/ask87_opencode" }]
 }
 ```
 
